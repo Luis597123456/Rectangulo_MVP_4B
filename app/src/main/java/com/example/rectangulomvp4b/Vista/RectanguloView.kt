@@ -14,7 +14,7 @@ class RectanguloView : RectanguloContract.RectanguloView {
         var opcion: String
 
         do {
-            println("--- Calculadora de Rectángulos ---")
+            println("---Calculadora de Rectángulos---")
             println("Captura la base del rectángulo:")
             val base = readln().toFloatOrNull() ?: 0f
             println("Captura la altura del rectángulo:")

@@ -5,7 +5,6 @@ import com.example.rectangulomvp4b.Model.RectanguloModel
 
 class RectanguloPresenter(private val vista: RectanguloContract.RectanguloView) :
     RectanguloContract.RectanguloPresenter {
-
     private val modelo: RectanguloContract.RectanguloModel = RectanguloModel()
 
     override fun CalcularArea(base: Float, altura: Float) {

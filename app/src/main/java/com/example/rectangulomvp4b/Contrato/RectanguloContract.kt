@@ -14,7 +14,6 @@ interface RectanguloContract {
         fun CalcularTipoRectangulo(base: Float, altura: Float): String
         fun ValidarRectangulo(base: Float, altura: Float): Boolean
     }
-
     interface RectanguloPresenter {
         fun CalcularArea(base: Float, altura: Float)
         fun CalcularPerimetro(base: Float, altura: Float)

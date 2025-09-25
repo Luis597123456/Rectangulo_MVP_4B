@@ -7,7 +7,6 @@ class RectanguloModel : RectanguloContract.RectanguloModel {
     override fun CalcularArea(base: Float, altura: Float): Float {
         return base * altura
     }
-
     override fun CalcularPerimetro(base: Float, altura: Float): Float {
         return 2 * (base + altura)
     }

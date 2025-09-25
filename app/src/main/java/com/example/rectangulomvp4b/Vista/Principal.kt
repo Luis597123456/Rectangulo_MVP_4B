@@ -8,6 +8,6 @@ fun main() {
     val presentador = RectanguloPresenter(vista)
     vista.setPresenter(presentador)
 
-    println("=== Calculadora de Rectángulos MVP ===")
+    println("===Calculadora de Rectángulos MVP ===")
     vista.inicio()
 }
